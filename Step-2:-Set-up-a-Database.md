@@ -2,10 +2,6 @@ You will need to create a database for your site to hold data about images, imag
 
 Next, configure your database settings.
 
-Then, check information about your database:
-* host
-* database
-* user
-* password
+Then, check information about your database, host, database, user, and password.
 
-Copy that data into their respective $vars in mysql.php
+Copy that data into their respective $vars in mysql.php using a text editor.
